@@ -1,0 +1,3 @@
+PES2UG23CS092
+docker system prune -a can be used to remove all unused images,
+containers, networks, and build cache in one command.
